@@ -1,0 +1,97 @@
+body{
+    margin: auto;
+ 
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    max-width: 1200px;
+    background-color: rgb(230,230,230);
+}
+
+.box{
+    border: none;
+    border-radius: 15px;
+    background-color: aquamarine;
+    height: auto;
+    width: 25vw;
+    box-shadow: 4px 5px 6px;
+    width: 90%;
+    max-width: 400px;
+
+}
+
+.header{
+    text-align: center;
+    padding: 10px;
+    font-size:1.7em;
+font-weight: 900;
+border-bottom: 0.6px solid black;
+margin-bottom: 20px;
+}
+
+.textbox{
+  text-align: center;
+  display: flex;
+  justify-content: space-evenly;
+  
+}
+
+input{
+    padding: 9px;
+    border-radius: 5px;
+    width: 230px;
+    box-shadow:4px 4.5px 5px ;
+    font-weight: 700;
+    color: rgb(34, 32, 32);
+}
+
+#submit{
+    height: 40px;
+    border-radius: 10px;
+    width: 60px;
+  border: 2px;
+    background-color: rgb(248, 207, 73);
+    font-weight: 700;
+}
+
+#submit:hover{
+border:2px  solid black;
+  box-shadow:3px 4px 5px ;
+}
+
+ul{
+    list-style: none;
+    padding: 15px;
+    margin-left: 11px;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid white;
+    height: 20px;
+    border-radius:8px;
+    padding: 8px;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+li:hover{
+    border: 1.5px solid black;
+    box-shadow: 2px 2.5px 3px;
+}
+
+.delete-btn{
+height: 20px;
+    border-radius: 10px;
+    width: 60px;
+  border: 2px;
+    background-color: rgb(248, 207, 73);
+    font-weight: 700;
+}
+.delete-btn:hover{
+    border:2px  solid black;
+  box-shadow:3px 4px 5px ;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List (Clean Version)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    h2 { color: #444; }
+    ul { list-style: none; padding: 0; }
+    li { 
+      padding: 8px; 
+      margin: 5px 0; 
+      background: #e9e9e9; 
+      border-radius: 5px; 
+      display: flex; 
+      justify-content: space-between;
+      align-items: center;
+    }
+    li.done { text-decoration: line-through; color: gray; }
+    .buttons { display: flex; gap: 5px; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h2>My To-Do List</h2>
+  <input type="text" id="taskInput" placeholder="Add a task">
+  <button id="addBtn">Add</button>
+  <ul id="taskList"></ul>
+
+  <script>
+    const input = document.getElementById("taskInput");
+    const addBtn = document.getElementById("addBtn");
+    const taskList = document.getElementById("taskList");
+
+    // Add task function
+    function addTask() {
+      const text = input.value.trim();
+      if (text === "") return;
+
+      const li = document.createElement("li");
+      li.textContent = text;
+
+      const btns = document.createElement("div");
+      btns.classList.add("buttons");
+
+      const doneBtn = document.createElement("button");
+      doneBtn.textContent = "✔";
+      doneBtn.addEventListener("click", () => li.classList.toggle("done"));
+
+      const delBtn = document.createElement("button");
+      delBtn.textContent = "✖";
+      delBtn.addEventListener("click", () => li.remove());
+
+      btns.appendChild(doneBtn);
+      btns.appendChild(delBtn);
+      li.appendChild(btns);
+
+      taskList.appendChild(li);
+      input.value = "";
+    }
+
+    // Event listeners
+    addBtn.addEventListener("click", addTask);
+    input.addEventListener("keypress", (e) => {
+      if (e.key === "Enter") addTask();
+    });
+  </script>
+</body>
+</html>
